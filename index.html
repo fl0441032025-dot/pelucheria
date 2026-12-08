@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Peluchelia: encuentra peluches suaves, tiernos y especiales para regalar.">
+  <title>Peluchelia | Tienda de peluches</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="announcement">♡ Envíos a todo El Salvador · Un detalle bonito alegra el día ♡</div>
+  <header class="site-header">
+    <a class="brand" href="#inicio" aria-label="Peluchelia, ir al inicio">
+      <span class="brand-icon">🧸</span><span><strong>Peluchelia</strong><small>Tienda de Peluches</small></span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú" aria-expanded="false">☰</button>
+    <nav class="main-nav" id="mainNav">
+      <a class="nav-link active" href="#inicio">Inicio</a>
+      <a class="nav-link" href="#catalogo">Catálogo</a>
+      <a class="nav-link" href="#categorias">Categorías</a>
+      <a class="nav-link" href="#nosotros">Nosotros</a>
+      <a class="nav-link" href="#contacto">Contacto</a>
+    </nav>
+    <div class="header-actions">
+      <label class="search-box"><span>⌕</span><input id="searchInput" type="search" placeholder="Buscar peluches..." aria-label="Buscar peluches"></label>
+      <button class="cart-button" id="openCart" aria-label="Abrir carrito">🛒<span id="cartCount">0</span></button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="hero-copy">
+        <span class="eyebrow">PEQUEÑOS DETALLES, GRANDES SONRISAS</span>
+        <h1>Peluches que<br><em>enamoran</em> ♡</h1>
+        <p>Encuentra tu compañero favorito y hazlo parte de tus mejores momentos.</p>
+        <a class="primary-button" href="#catalogo">Ver catálogo <span>→</span></a>
+        <div class="hero-note"><span>✦</span> Suavecitos, adorables y listos para abrazar</div>
+      </div>
+      <div class="hero-art" aria-label="Colección de peluches tiernos">
+        <div class="sparkle sparkle-one">✧</div><div class="sparkle sparkle-two">♡</div>
+        <div class="hero-plush hero-bear"><img src="assets/osito.jpg" alt="Osito de peluche"></div>
+        <div class="hero-plush hero-bunny"><img src="assets/conejita.jpg" alt="Conejita de peluche"></div>
+        <div class="hero-sticker">Hechos para<br><b>abrazar</b> ♡</div>
+      </div>
+    </section>
+
+    <section class="categories section-wrap" id="categorias">
+      <div class="section-heading"><span class="eyebrow">ENCUENTRA TU FAVORITO</span><h2>Nuestras categorías</h2></div>
+      <div class="category-list">
+        <button class="category-card selected" data-category="Todos"><span>🧸</span><b>Todos</b></button>
+        <button class="category-card" data-category="Ositos"><span>🐻</span><b>Ositos</b></button>
+        <button class="category-card" data-category="Conejitos"><span>🐰</span><b>Conejitos</b></button>
+        <button class="category-card" data-category="Animalitos"><span>🐱</span><b>Animalitos</b></button>
+        <button class="category-card" data-category="Fantasia"><span>🌈</span><b>Fantasía</b></button>
+      </div>
+    </section>
+
+    <section class="catalog section-wrap" id="catalogo">
+      <div class="catalog-heading"><div><span class="eyebrow">UN ABRAZO TE ESTÁ ESPERANDO</span><h2>Catálogo de peluches</h2><p id="resultsText">Explora nuestra colección especial.</p></div>
+        <div class="catalog-controls"><select id="categoryFilter" aria-label="Filtrar por categoría"><option value="Todos">Todas las categorías</option><option>Ositos</option><option>Conejitos</option><option>Animalitos</option><option>Fantasia</option></select><select id="sortSelect" aria-label="Ordenar productos"><option value="featured">Más populares</option><option value="low">Menor precio</option><option value="high">Mayor precio</option><option value="az">Nombre A-Z</option></select></div>
+      </div>
+      <div class="product-grid" id="productGrid" aria-live="polite"></div>
+      <div class="empty-state" id="emptyState" hidden><span>🔎</span><h3>No encontramos ese peluche</h3><p>Prueba con otro nombre o categoría.</p><button class="text-button" id="clearFilters">Ver todos los peluches</button></div>
+    </section>
+
+    <section class="promo section-wrap" id="nosotros"><div class="promo-icon">💗</div><div><span class="eyebrow">UN REGALO CON MUCHO AMOR</span><h2>Un peluche, mil recuerdos.</h2><p>En Peluchelia creemos que los abrazos también se pueden regalar. Seleccionamos peluches especiales para acompañar tus momentos favoritos.</p></div><a class="secondary-button" href="#catalogo">Elegir un peluche</a></section>
+
+    <section class="benefits section-wrap"><div><span>🚚</span><b>Envíos nacionales</b><small>Recibe tu pedido en casa</small></div><div><span>💝</span><b>Listos para regalar</b><small>Detalles que emocionan</small></div><div><span>🔒</span><b>Compra segura</b><small>Tu pedido en buenas manos</small></div><div><span>💬</span><b>Atención cercana</b><small>Estamos para ayudarte</small></div></section>
+  </main>
+
+  <footer id="contacto"><div class="footer-main"><div class="brand footer-brand"><span class="brand-icon">🧸</span><span><strong>Peluchelia</strong><small>Tienda de Peluches</small></span></div><p>Un poquito de ternura para todos los días. ♡</p><div class="footer-links"><a href="#inicio">Inicio</a><a href="#catalogo">Catálogo</a><a href="#nosotros">Nosotros</a><a href="mailto:hola@peluchelia.com">hola@peluchelia.com</a></div></div><div class="footer-bottom">© <span id="year"></span> Peluchelia. Hecho con ♡</div></footer>
+
+  <div class="overlay" id="overlay"></div>
+  <aside class="cart-drawer" id="cartDrawer" aria-label="Carrito de compras" aria-hidden="true"><div class="drawer-header"><div><span class="eyebrow">TU SELECCIÓN</span><h2>Mi carrito <span id="drawerCount">(0)</span></h2></div><button class="icon-button" id="closeCart" aria-label="Cerrar carrito">✕</button></div><div class="cart-items" id="cartItems"></div><div class="cart-empty" id="cartEmpty"><span>🧸</span><h3>Tu carrito está esperando</h3><p>Agrega ese peluche que te robó el corazón.</p><button class="primary-button" id="continueShopping">Ver peluches</button></div><div class="cart-summary" id="cartSummary"><div class="summary-line"><span>Subtotal</span><b id="subtotal">$0.00</b></div><div class="summary-line"><span>Envío</span><span>Se coordina al confirmar</span></div><div class="summary-line total"><span>Total</span><b id="total">$0.00</b></div><button class="primary-button checkout-button" id="checkoutButton">Continuar compra →</button><small class="secure-note">♡ Compra de demostración · Sin cobros reales</small></div></aside>
+
+  <dialog class="checkout-dialog" id="checkoutDialog"><form id="checkoutForm"><div class="dialog-heading"><div><span class="eyebrow">¡YA CASI ES TUYO!</span><h2>Datos de tu pedido</h2></div><button type="button" class="icon-button" id="closeCheckout" aria-label="Cerrar">✕</button></div><p class="dialog-intro">Completa tus datos para preparar el resumen de tu compra.</p><label>Nombre completo<input name="name" type="text" placeholder="Tu nombre" required minlength="3"></label><label>Teléfono<input name="phone" type="tel" placeholder="0000-0000" required minlength="8"></label><label>Dirección de entrega<textarea name="address" rows="3" placeholder="Departamento, municipio y dirección" required></textarea></label><label>Notas del pedido <small>(opcional)</small><textarea name="notes" rows="2" placeholder="Indicaciones adicionales"></textarea></label><div class="checkout-total"><span>Total de tu pedido</span><b id="checkoutTotal">$0.00</b></div><button class="primary-button submit-order" type="submit">Generar resumen del pedido</button><small class="secure-note">Este sitio es una demostración; no procesa pagos.</small></form></dialog>
+  <div class="toast" id="toast" role="status"></div>
+</body>
+</html>
